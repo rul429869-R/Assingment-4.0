@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Application Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Job Application Tracker</h1>
+
+ 
+  <div class="stats">
+    <div class="stat-card">
+      <p>Total</p>
+      <h2 id="total">0</h2>
+    </div>
+    <div class="stat-card">
+      <p>Interview</p>
+      <h2 id="interview">0</h2>
+    </div>
+    <div class="stat-card">
+      <p>Rejected</p>
+      <h2 id="rejected">0</h2>
+    </div>
+  </div>
+
+  <!-- Filter -->
+  <div class="job-header">
+    <h3>Available Jobs</h3>
+    <div class="filters">
+      <button class="active" onclick="filterJobs('All')">All</button>
+      <button onclick="filterJobs('Interview')">Interview</button>
+      <button onclick="filterJobs('Rejected')">Rejected</button>
+    </div>
+  </div>
+
+  <!-- Job Cards -->
+  <div id="jobList" class="job-list"></div>
+
+</div>
+
+<script src="scrept.js"></script>
+</body>
+</html>
